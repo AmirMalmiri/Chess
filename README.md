@@ -46,3 +46,7 @@ The engine matched `python-chess` on all 242,422 positions of a 2000-game run.
 
 - Promotion menu (the window currently always promotes to a queen)
 - Computer opponent (evaluation and minimax)
+
+## Credits
+
+I built this project with help from Claude, an AI assistant by Anthropic. Claude guided me with tasks, hints and tests, wrote some parts of the code (including the test scripts and the Pygame wiring) and wrote this README.
